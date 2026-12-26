@@ -11,7 +11,7 @@ Global numaralara (E.164) WhatsApp üzerinden toplu/yinelenen mesaj gönderen No
 ## Kurulum
 
 ```powershell
-cd C:\Users\kamra\Downloads\BAL
+cd  (oluşturduğunuz dosya)
 npm init -y
 npm i @whiskeysockets/baileys qrcode-terminal pino --prefix . --ignore-scripts
 ```
